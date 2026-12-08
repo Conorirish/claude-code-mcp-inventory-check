@@ -1,0 +1,14 @@
+{
+  "slug": "claude-code-mcp-inventory-check",
+  "owner": "Conorirish",
+  "title": "How to Add a Read-Only Inventory Check MCP Tool to Claude Code",
+  "mode": "integration",
+  "topics": [
+    "claude-code",
+    "mcp",
+    "python",
+    "inventory"
+  ],
+  "status": "draft",
+  "date": "2026-12-08"
+}

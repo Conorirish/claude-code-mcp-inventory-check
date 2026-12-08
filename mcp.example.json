@@ -1,0 +1,10 @@
+{
+  "mcpServers": {
+    "inventory": {
+      "command": "/absolute/path/to/python",
+      "args": [
+        "/absolute/path/to/server.py"
+      ]
+    }
+  }
+}
